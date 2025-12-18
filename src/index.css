@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Подключение шрифтов ALS Sirius */
+@font-face {
+  font-family: 'ALS Sirius';
+  src: url('./fonts/ALS_Sirius_Regular_0.95.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ALS Sirius';
+  src: url('./fonts/ALS_Sirius_Regular_0.95.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ALS Sirius';
+  src: url('./fonts/ALS_Sirius_Bold_0.95.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ALS Sirius';
+  src: url('./fonts/ALS_Sirius_Bold_0.95.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'ALS Sirius';
+}
+
+/* Сохранение подчеркивания и курсива */
+* {
+  text-decoration-skip-ink: none !important;
+}
+
+u, .underline, [style*="text-decoration: underline"] {
+  text-decoration: underline !important;
+  text-decoration-skip-ink: none !important;
+  text-underline-offset: 2px;
+}
+
+em, i, .italic {
+  font-style: italic;
+}
+
+strong, b, .bold {
+  font-weight: 700;
+}
