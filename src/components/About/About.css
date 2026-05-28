@@ -1,0 +1,229 @@
+.about-page {
+    width: 100%;
+}
+
+/* Hero */
+.about-hero {
+    background-color: rgba(29, 29, 29, 1);
+    background-image: url("../../styles/backgroung.svg");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    padding: 130px 0 110px;
+}
+
+.about-hero__inner {
+    width: 1216px;
+    padding: 0 55px;
+}
+
+.about-hero__label {
+    font-family: var(--font-Regular);
+    font-size: 16px;
+    letter-spacing: 0.09em;
+    color: var(--yellow);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.about-hero__title {
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.09em;
+    color: white;
+    margin-bottom: 32px;
+}
+
+.about-hero__accent {
+    color: var(--yellow);
+}
+
+.about-hero__sub {
+    font-family: var(--font-Regular);
+    font-size: 18px;
+    line-height: 1.65;
+    color: rgba(180, 180, 180, 1);
+    letter-spacing: 0.04em;
+    max-width: 620px;
+}
+
+/* Sections */
+.about-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.about-section--dark {
+    background-color: rgba(29, 29, 29, 1);
+    background-image: url("../../styles/backgroung.svg");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.about-section--light {
+    background: rgba(243, 245, 246, 1);
+}
+
+.about-section__inner {
+    width: 1216px;
+    padding: 0 55px;
+}
+
+.about-section__title {
+    font-family: var(--font-Bold);
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: 0.09em;
+    color: #1d1d1d;
+    margin-bottom: 48px;
+}
+
+.about-section__title--white {
+    color: white;
+}
+
+.about-section__text {
+    font-family: var(--font-Regular);
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(60, 60, 60, 1);
+    letter-spacing: 0.04em;
+    max-width: 780px;
+    margin-bottom: 48px;
+}
+
+/* Features */
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.about-feature {
+    background: rgba(42, 42, 42, 1);
+    border-radius: 0 0 12px 12px;
+    padding: 24px 28px 28px;
+}
+
+.about-feature__title {
+    font-family: var(--font-Bold);
+    font-size: 18px;
+    letter-spacing: 0.07em;
+    color: var(--yellow);
+    margin-bottom: 10px;
+}
+
+.about-feature__text {
+    font-family: var(--font-Regular);
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(170, 170, 170, 1);
+}
+
+/* Steps */
+.about-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    position: relative;
+}
+
+.about-steps::before {
+    content: '';
+    position: absolute;
+    top: 26px;
+    left: 36px;
+    right: 36px;
+    border-top: 2px dashed var(--yellow);
+    opacity: 0.6;
+}
+
+.about-steps::after {
+    content: '';
+    position: absolute;
+    top: 26px;
+    right: 20px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(243, 245, 246, 1);
+    border: 3px solid var(--yellow);
+    transform: translateY(-50%);
+}
+
+.about-step {
+    position: relative;
+}
+
+.about-step__num {
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--orange);
+    -webkit-text-stroke: 3px rgba(29, 29, 29, 0.25);
+    line-height: 1;
+    margin-bottom: 12px;
+    position: relative;
+    display: inline-block;
+    background: rgba(243, 245, 246, 1);
+    padding: 0 10px;
+}
+
+.about-step__title {
+    font-family: var(--font-Bold);
+    font-size: 18px;
+    letter-spacing: 0.07em;
+    color: #1d1d1d;
+    margin-bottom: 10px;
+}
+
+.about-step__text {
+    font-family: var(--font-Regular);
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(70, 70, 70, 1);
+}
+
+/* Audience */
+.about-audience {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 32px;
+}
+
+.about-audience__card {
+    width: 340px;
+    border-radius: 15px 15px 0 0;
+    padding: 24px 24px 20px;
+    box-sizing: border-box;
+}
+
+.about-audience__title {
+    font-family: var(--font-Bold);
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: 0.07em;
+    color: var(--yellow);
+    margin-bottom: 12px;
+}
+
+.about-audience__text {
+    font-family: var(--font-Regular);
+    font-size: 15px;
+    line-height: 1.6;
+    color: white;
+}
+
+.about-audience__strip {
+    width: 340px;
+    height: 13px;
+    border-radius: 0 0 15px 15px;
+}
